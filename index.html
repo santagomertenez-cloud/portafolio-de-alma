@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Alma Cortez — Portafolio Culinario</title>
+  <meta name="description" content="Portafolio culinario de Alma Cortez, cocinera elegante y fina. Alma de Victoriana." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500;600;700&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header class="site-header">
+    <div class="header-side">Portafolio culinario</div>
+    <h1 class="brand">Alma Cortez</h1>
+    <div class="header-side right">Est. 2018</div>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-text">
+      <p class="eyebrow">Portafolio culinario</p>
+      <h2 class="hero-title">Alma <em>de</em> Victoriana</h2>
+      <p class="hero-desc">
+        Cocinera elegante, fina. Presentación impecable por la cocinera Alma Moreha Cortez.
+      </p>
+    </div>
+    <div class="hero-portrait">
+      <img src="images/alma.jpg" alt="Retrato de la cocinera Alma Cortez" />
+    </div>
+  </section>
+
+  <!-- DESCRIPCIÓN PERSONAL -->
+  <section class="about">
+    <div class="about-inner">
+      <span class="ornament">✦</span>
+      <p>
+        Alma Cortez es una cocinera creativa, detallista y apasionada por la herencia
+        culinaria victoriana. Cada plato es una pieza de autor, donde la elegancia
+        del producto se encuentra con la precisión del oficio.
+      </p>
+    </div>
+  </section>
+
+  <!-- BARRA DE NAVEGACIÓN -->
+  <nav class="nav">
+    <a href="#comidas">Comidas</a>
+    <a href="#fotos">Fotos y reseñas</a>
+    <a href="#reservar">Reservar ya</a>
+    <a href="#entrada">Entrada Victoriana</a>
+    <a href="#risotto">Risotto Ruby</a>
+    <a href="#pollo">Pollo Reina Morena</a>
+  </nav>
+
+  <!-- MENÚ -->
+  <section class="menu" id="comidas">
+    <p class="section-eyebrow">Carta · Menú</p>
+    <h3 class="section-title">Selección de la casa</h3>
+
+    <div class="menu-grid">
+      <article class="dish" id="entrada">
+        <div class="dish-img"><img src="images/entrada.jpg" alt="Entrada Victoriana" /></div>
+        <h4>Entrada Victoriana</h4>
+        <p>Bocados delicados con flores comestibles y reducción de frutos rojos.</p>
+      </article>
+
+      <article class="dish" id="risotto">
+        <div class="dish-img"><img src="images/risotto.jpg" alt="Risotto Ruby" /></div>
+        <h4>Risotto Ruby</h4>
+        <p>Arroz cremoso teñido con remolacha, queso curado y hierbas frescas.</p>
+      </article>
+
+      <article class="dish" id="pollo">
+        <div class="dish-img"><img src="images/pollo.jpg" alt="Pollo Reina Morena" /></div>
+        <h4>Pollo Reina Morena</h4>
+        <p>Ave dorada al horno con puré de papa morada y salsa de la casa.</p>
+      </article>
+
+      <article class="dish">
+        <div class="dish-img"><img src="images/vino.jpg" alt="Vino de la casa" /></div>
+        <h4>Vino de la casa</h4>
+        <p>Selección de tintos y blancos cuidadosamente maridados con cada plato.</p>
+      </article>
+    </div>
+  </section>
+
+  <!-- VICTORIANA -->
+  <section class="victoriana" id="fotos">
+    <div class="victoriana-img">
+      <img src="images/comedor.jpg" alt="Comedor del restaurante Victoriana" />
+    </div>
+    <div class="victoriana-text">
+      <p class="section-eyebrow">El lugar</p>
+      <h3 class="section-title">Victoriana</h3>
+      <p>
+        Una mesa elegante en el corazón de la ciudad. Reservas, menús y reseñas del
+        comedor donde Alma da vida a su cocina de autor.
+      </p>
+      <p class="quote">
+        “Una experiencia inolvidable. Cada plato cuenta una historia.”
+        <span>— Reseña del comedor</span>
+      </p>
+    </div>
+  </section>
+
+  <!-- RESERVAR -->
+  <section class="reserve" id="reservar">
+    <h3 class="section-title light">Aparta tu lugar</h3>
+    <p>Reservas para experiencias privadas, cenas de autor y eventos especiales.</p>
+
+    <form
+      class="reserve-form"
+      action="mailto:reservas@almacortez.com"
+      method="post"
+      enctype="text/plain"
+    >
+      <div class="form-row">
+        <input type="text" name="Nombre" placeholder="Nombre" required />
+        <input type="email" name="Correo" placeholder="Correo electrónico" required />
+      </div>
+      <div class="form-row">
+        <input type="date" name="Fecha" required />
+        <input type="number" name="Personas" placeholder="Personas" min="1" max="20" required />
+      </div>
+      <textarea name="Mensaje" placeholder="Cuéntanos sobre tu reservación..." rows="3"></textarea>
+      <button type="submit" class="btn">Enviar reservación</button>
+    </form>
+
+    <p class="reserve-alt">
+      O escríbenos directamente:
+      <a href="mailto:reservas@almacortez.com">reservas@almacortez.com</a>
+      ·
+      <a href="tel:+525555555555">+52 55 5555 5555</a>
+    </p>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <p>© Alma Cortez · Portafolio culinario</p>
+    <p>Mexico City · reservas@almacortez.com</p>
+  </footer>
+
+</body>
+</html>
